@@ -1,4 +1,4 @@
-# Library Management System
+# Library Management System :-
 
 A console application written in plain Java that manages a small library: books, members, borrowing and returning. Data is saved to text files, so nothing is lost when you close the program.
 
