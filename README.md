@@ -123,7 +123,6 @@ I know about these and plan to fix them. Being honest about them is part of the 
 
 - Passwords are stored in plain text in `StorageMembers.txt`. This is acceptable for a learning project and **not** for real software. They should be hashed.
 - The admin sign-up password is hardcoded in `Library.signUp`.
-- A `;` inside a title, name or email will corrupt the data files.
 - Entering text where a number is expected closes the program instead of asking again.
 - Custom exceptions are not used. Operations return `true` or `false`, so some error messages are less specific than they should be.
 - Search matches the title only, and is case-sensitive.
